@@ -48,22 +48,7 @@
       "percentile": 0
     }
   ],
-  "events": [
-    {
-      "kind": "overall",
-      "subject": "Overall rank",
-      "from": "D",
-      "to": "E",
-      "at": "2026-11-24T03:18:31.558Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "VIT",
-      "from": "C",
-      "to": "D",
-      "at": "2026-11-24T03:18:31.558Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -193,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-30",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 0,
@@ -483,5 +473,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-11-29T23:05:59.845Z"
+  "syncedAt": "2026-12-01T07:42:27.029Z"
 }
